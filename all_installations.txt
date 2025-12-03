@@ -1,0 +1,1 @@
+pip install fastapi uvicorn passlib[bcrypt] python-jose python-multipart (for installing bcrypt)
